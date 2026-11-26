@@ -6,7 +6,7 @@ Session: 2026/2027 (SEM 1) | Programme: Bachelor of Computer Science With Inform
 | :--- | :--- | :--- | :--- |
 | Amar Haiqal Bin Shaiful Rizal | S88338 | amarhaiqal3320 | Flowcharts, Formatting |
 | Nurin Hasyimah Binti Rosli | 86683 | syima06 | Introduction, Requirements |
-| Mohammad Zul Nabil Bin Fazil Hamid | S88277 | zulnabil857-dev | Pseudocode, Compilation |
+| Mohamad Zul Nabil Bin Fazil Hamid | S88277 | zulnabil857-dev | Pseudocode, Compilation |
 
 ## Folder guide
 - '/introduction' - System background and purpose
