@@ -4,9 +4,9 @@ Session: 2026/2027 (SEM 1) | Programme: Bachelor of Computer Science With Inform
 ## Team Members and Roles
 | Name | Matic No. | GitHub Username | Role |
 | :--- | :--- | :--- | :--- |
-| Amar Haiqal Bin Shaiful Rizal | S88338 | amarhaiqal3320 | Flowcharts, Formatting |
+| Amar Haiqal Bin Shaiful Rizal | S88338 | amarhaiqal3320 | Flowcharts, Introduction |
 | Nurin Hasyimah Binti Rosli | S86683 | syima06 | Pseudocode, Compilation |
-| Mohamad Zul Nabil Bin Fazil Hamid | S88277 | zulnabil857-dev | Introduction, Requirements |
+| Mohamad Zul Nabil Bin Fazil Hamid | S88277 | zulnabil857-dev | Formatting, Requirements |
 
 ## Folder guide
 - '/introduction' - System background and purpose
