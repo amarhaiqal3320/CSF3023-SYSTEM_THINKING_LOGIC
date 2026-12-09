@@ -10,9 +10,11 @@
 | Nurin Hasyimah Binti Rosli | S86683 | syima06 | Pseudocode, Compilation |
 | Mohamad Zul Nabil Bin Fazil Hamid | S88277 | zulnabil857-dev | Formatting |
 
-## Folder guide
-- '/introduction' - System background and purpose
-- '/requirements' - Five functional requirements
-- '/flowcharts' - One flowchart per requirement
-- '/pseudocode' - One pseudocode set per requirement
-- '/report' - Final PDF report
+## Repository Structure
+| Folder | Contents |
+| :--- | :--- |
+| ['/introduction'](./introduction) | System background, purpose, and context |
+| ['/requirements'](./requirements) | Functional requirement specifications |
+| ['/flowcharts'](./flowcharts) | Logic flowcharts for each requirement |
+| ['/pseudocode'](./pseudocode) | Structured pseudocode for each requirement |
+| ['/report'](./report) | Final compiled PDF project report |
