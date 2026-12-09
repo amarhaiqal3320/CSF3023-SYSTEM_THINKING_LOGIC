@@ -1,5 +1,7 @@
 # CSF3023-SYSTEM_THINKING_LOGIC: Online Leave Management System
-Session: 2026/2027 (SEM 1) | Programme: Bachelor of Computer Science With Informatic Maritime (Honour) | Lecturer: EN. MUHAMMAD SYAFFIQ HAZARI BIN ZULKEFLI
+Session: 2026/2027 (SEM 1) 
+Programme: Bachelor of Computer Science With Informatic Maritime (Honour) 
+Lecturer: EN. MUHAMMAD SYAFFIQ HAZARI BIN ZULKEFLI
 
 ## Team Members and Roles
 | Name | Matic No. | GitHub Username | Role |
