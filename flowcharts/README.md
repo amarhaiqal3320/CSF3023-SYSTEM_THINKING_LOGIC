@@ -9,8 +9,8 @@ This folder contains the logic flowcharts for each functional requirement of the
 
 ## Flowchart Index
 
-| ID | Flowchart Title | Diagram File |
-| :---: | :--- | :--- |
+| ID | Flowchart Title |
+| :---: | :--- |
 | **FR1** | User Login Flowchart |
 | **FR2** | Submit Leave Application Flowchart |
 | **FR3** | View Leave Application Flowchart |
