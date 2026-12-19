@@ -4,4 +4,4 @@
 - **Actor:** Employee
 - **Input:** Selection of a submitted leave application
 - **Process/Logic:** The system retrieves the current status of the selected leave application from the database and evaluates whether it is Pending, Approved, or Rejected.
-- **Output:** Current application status("Status: Pending", "Status: Approved", or "Status: Rejected" )
+- **Output:** Current application status(`"Status: Pending"`, `"Status: Approved"`, or `"Status: Rejected"` )
