@@ -13,8 +13,8 @@
 ## Repository Structure
 | Folder | Contents |
 | :--- | :--- |
-| [`/introduction`](./introduction) | System background, purpose, and context |
-| [`/requirements`](./requirements) | Functional requirement specifications |
-| [`/flowcharts`](./flowcharts) | Logic flowcharts for each requirement |
-| [`/pseudocode`](./pseudocode) | Structured pseudocode for each requirement |
-| [`/report`](./report) | Final compiled PDF project report |
+| [`Introduction`](./introduction) | System background, purpose, and context |
+| [`Requirements`](./requirements) | Functional requirement specifications |
+| [`Flowcharts`](./flowcharts) | Logic flowcharts for each requirement |
+| [`Pseudocode`](./pseudocode) | Structured pseudocode for each requirement |
+| [`Report`](./report) | Final compiled PDF project report |
